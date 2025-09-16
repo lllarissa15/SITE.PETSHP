@@ -1,0 +1,71 @@
+/*ESTILIZAÇÃO DA PÁGINA HTML CURIOSIDADES*/
+h2{
+    background-color: #c0262c;
+    color: #fff;
+    font-size: 2.5em;
+    letter-spacing: .1em;
+    width: 470px;
+    padding: 61px 400px 61px 100px; 
+    background-image: url(imagens/importante-saber.jpg);
+    background-repeat: no-repeat;
+    background-position: center right, center center;
+}
+figure{
+    border: #c0262c dashed 2px;
+    text-align: center;
+    padding: 20px 0 0;
+    border-radius: 35px 35px 0 0;
+
+}
+figcaption{
+    background-color: #c0262c;
+    color: #fff;
+    font-size: 1.5em;
+    padding: 10px 0;
+}
+ul li{
+    list-style-type: none;
+    list-style-image: url(imagens/ossinho.png);
+    margin: 20px 0;
+    list-style-position: inside;
+    /*ESTILIZAÇÃO DE CONTEUDO DA LISTA DESCRIÇÃO*/
+}
+dt{
+    background-color: #c0262c;
+    color: #fff;
+    padding: 8px;
+}
+dd{
+    border: #c0262c solid 2px;
+    border-radius:  0 0 25px  25px;
+    padding: 20px 20px 0;
+    margin-bottom: 30px;
+    margin-top: -2px;
+}
+dd a[target="_blank"]{
+    text-decoration: none;
+    color: #c0262c;
+    font-weight: bold;
+    padding: 7px;
+    display: inline-block;
+}
+/*HOVER USADO PARA ESTILIZAR QUANDO O MOUSE PASSA EM CIMA DO TEXTO*/
+dd a[target="_blank"]:hover{
+    text-decoration:underline;    
+}
+
+dd a[href="#indice"]{
+    text-decoration: none;
+    color: #c0262c;
+    font-weight: bold;
+    padding: 7px 0 7px 30px; 
+    background: url(imagens/seta-voltar.png) no-repeat left center;
+}
+
+/*HOVER USADO PARA ESTILIZAR QUANDO O MOUSE PASSA EM CIMA DO TEXTO*/
+dd a[href="#indice"]:hover{
+    text-decoration:underline;
+    background: url(imagens/seta-voltar-hover.png) no-repeat left center;
+    
+}
+
